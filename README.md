@@ -1,3 +1,4 @@
+pet app
 # Super App Pet – MVP
 
 Estrutura inicial para o marketplace pet com backend Node/Prisma, painel web em React e app mobile (Expo) para o tutor.
